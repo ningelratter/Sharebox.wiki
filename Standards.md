@@ -68,7 +68,23 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 					**// TODO exception: Falsches Passwort in der GUI**
 				}
 
+   Eclipse kann die TODO auch mit einer Funktion filtern, so dass wir eine Liste haben und sehen was noch zu tun ist.
+
 10. Bevor ihr eine neue Version commited also hochladet dokumentiert bitte kurz Veränderungen etc. Was habt ihr neu implementiert, was ist noch zu tun!
 
 11. Unter super wichtig ist, dass wir wissen wer gerade an was arbeitet - nicht dass Codeblöcke von zwei verschiedenen Personen bearbeitet werden und die Arbeit für einen von beiden umsonst war. 
 
+
+***
+
+Ich möchte noch darauf hinweisen, dass ich die Packages umbenannt habe. Wir haben jetzt mehrere eins für die Models, Service und die Guis.
+
+Die Controllerklasse ist nur zur Steuerung da. Inhaltlich macht sie nichts. Er erzeugt alle Services. Das checken und prüfen sind komplett Aufgaben der Serviceklassen.
+
+Für jedes Panel(Gui) muss eine serialVersionUID angelegt werden, die raucht eclipse zur Identifizierung.
+
+Die MainApplicationFrame.java im package gui ist unsere Start-Application.
+
+Alle Services sind gezwungen die Superklasse des Controllers aufzurufen!!!
+
+Wichtig für die Vererbung! Ein guter Leitfaden um zu überprüfen, ob Klassen von einander erben sind die Bezeichnungen von Klassen. Nur Serviceklassen können von einander erben genauso wie nur Modelklasse von einander erben. Kein Sinn macht das Erben, wenn der Userservice von einem UserModel erbt.
