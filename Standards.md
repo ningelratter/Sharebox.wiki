@@ -33,7 +33,6 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
    niemals am Ende des Konstruktors stehen. 
   
        public User(String name, int id, double limit, String password, String mail, int language) {
-
 		setName(name);
 		setId(id);
 		setLimit(limit);
