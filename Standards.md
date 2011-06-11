@@ -74,7 +74,7 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 
 11. Unter super wichtig ist, dass wir wissen wer gerade an was arbeitet - nicht dass Codeblöcke von zwei verschiedenen Personen bearbeitet werden und die Arbeit für einen von beiden umsonst war. 
 
-
+12. Schreibt kleine Methoden und Klassen. Es gibt die eiserne Regel, dass eine Klasse nicht mehr als 100 Zeilen habe sollte. Beispielsweise habe ich jetzt das erzeugen einer id in eine eigene Methode ausgelagert. Das erleichtert einfach die Möglichkeit von Veränderung am Code, wenn sie nötig sind.
 ***
 
 Ich möchte noch darauf hinweisen, dass ich die Packages umbenannt habe. Wir haben jetzt mehrere eins für die Models, Service und die Guis.
