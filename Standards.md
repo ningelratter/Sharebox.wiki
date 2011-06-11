@@ -81,7 +81,7 @@ Ich möchte noch darauf hinweisen, dass ich die Packages umbenannt habe. Wir hab
 
 Die Controllerklasse ist nur zur Steuerung da. Inhaltlich macht sie nichts. Er erzeugt alle Services. Das checken und prüfen sind komplett Aufgaben der Serviceklassen.
 
-Für jedes Panel(Gui) muss eine serialVersionUID angelegt werden, die raucht eclipse zur Identifizierung.
+Für jedes Panel(Gui) muss eine serialVersionUID angelegt werden, die braucht eclipse zur Identifizierung.
 
 Die MainApplicationFrame.java im package gui ist unsere Start-Application.
 
