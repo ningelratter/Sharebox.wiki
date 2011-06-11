@@ -2,6 +2,8 @@
 
 ***
 
+Meldet euch bei github.com an! Und schickt und "folgt mir", so dass ich euch Rechte an meinem Quellcode geben kann. Erst dann könnt ihr auf den Quellcode zugreifen und die technischen Einstellungen tätigen.
+
 Rechts auf der Seite auf die der Link "SSH Public Key einrichten" verweist, findet ihr 
 
       Need help with public keys?
