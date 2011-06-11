@@ -1,7 +1,7 @@
-Ich bitte dringend darum, **dass wir uns an Standards halten**
-***
-, um es für alle einfacher und übersichtlicher zu halten - je mehr Standards desto leichter ist es fremden Code zu lesen. 
+Ich bitte dringend darum, **dass wir uns an Standards halten**, um es für alle einfacher und übersichtlicher zu halten - je mehr Standards desto leichter ist es fremden Code zu lesen. 
 Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
+***
+
 
 1. Kommentiert alles was ihr implementiert SOFORT. 
 2. Sortiert den Quelltext inhaltlich sinnvoll (bspw. erst alle Buttons erzeugen, dann die Label, dann die     
