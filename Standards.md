@@ -5,8 +5,8 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 
 1. _Kommentiert_ alles was ihr implementiert _SOFORT_. 
 
-2. _Sortiert den Quelltext inhaltlich sinnvoll_ (bspw. erst alle Buttons erzeugen, dann die Label, dann die     
-   Textfields).
+2. _Sortiert den Quelltext inhaltlich sinnvoll_ (bspw. erst alle Buttons erzeugen, dann die Label, dann die  Textfields).
+
 3. Kommentierung der Klasse selbst mit Angabe des _Autors_ und der _Version(Datum)_!  
                     
                 // 
@@ -59,4 +59,16 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 8. _Variablen_ die zum Beginn einer Klasse implementiert werden sollten nach den _Datentypen_ angeordnet    
    sein das erleichtert die Suche.
 
+9. Wenn ihr wisst, dass an einer Stelle inhaltlich noch nicht zu Ende implementiert wurde - dann kommentiert      bitte das ganze mit TODO. 
+           
+				if (user != null) {
+					UserModel userModel = new UserModel(user);
+					changePanel(new HomePanel(controller, userModel));
+				} else {
+					**// TODO exception: Falsches Passwort in der GUI**
+				}
+
+10. Bevor ihr eine neue Version commited also hochladet dokumentiert bitte kurz Veränderungen etc. Was habt ihr neu implementiert, was ist noch zu tun!
+
+11. Unter super wichtig ist, dass wir wissen wer gerade an was arbeitet - nicht dass Codeblöcke von zwei verschiedenen Personen bearbeitet werden und die Arbeit für einen von beiden umsonst war. 
 
