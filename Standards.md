@@ -8,14 +8,17 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 2. _Sortiert den Quelltext inhaltlich sinnvoll_ (bspw. erst alle Buttons erzeugen, dann die Label, dann die     
    Textfields).
 3. Kommentierung der Klasse selbst mit Angabe des _Autors_ und der _Version(Datum)_!  
-   
-    /**
-    * Diese GUI ist das Loginfenster.
-    *@author MW
-    *@version 11.06.11 
-    *
-    */ 
-   
+                    /**
+                    * 
+                    * This GUI is the first view if a user want to register himself. Extends from
+                    * ChangeablePanel.
+                    * 
+                    * @author MW
+                    * @version 11.06.11
+                    * 
+                    * 
+                    */
+
    Die Beschreibung der Klasse bitte immer über Autor und Version - sonst bekommen wir Schwierigkeiten bei       
    der Formatierung der Doku.
 
