@@ -68,7 +68,7 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 					**// TODO exception: Falsches Passwort in der GUI**
 				}
 
-   Eclipse kann die TODO auch mit einer Funktion filtern, so dass wir eine Liste haben und sehen was noch zu tun ist.
+   Eclipse kann alle TODOs auch mit einer Funktion filtern, so dass wir eine Liste haben und sehen was noch zu tun ist.
 
 10. Bevor ihr eine neue Version commited also hochladet dokumentiert bitte kurz Veränderungen etc. Was habt ihr neu implementiert, was ist noch zu tun!
 
