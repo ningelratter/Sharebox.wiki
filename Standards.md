@@ -53,11 +53,9 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 6. _getter und setter Methoden_ der Objektklassen File, User, Directory brauchen nicht kommentiert werden!!!
    Diese erschließen sich von selbst. Komplexere getter Methoden eher.
 
-7. In den Objektklassen bitte bei der Anordnung darauf achten,_ erst alle setter dann alle getter Methoden_
-   und diese bitte entsprechend der Reihenfolge im Konstruktor anordnen.
+7. In den Objektklassen _ alle setter und getter Methoden_ bitte entsprechend der Reihenfolge im Konstruktor anordnen.
 
-8. _Variablen_ die zum Beginn einer Klasse implementiert werden sollten nach den _Datentypen_ angeordnet    
-   sein das erleichtert die Suche.
+8. _Variablen_ die zum Beginn einer Klasse implementiert werden sollten nach Relevanz und oder nach den _Datentypen_ angeordnet sein, das erleichtert die Suche.
 
 9. Wenn ihr wisst, dass an einer Stelle inhaltlich noch nicht zu Ende implementiert wurde - dann kommentiert      bitte das ganze mit TODO. 
            
