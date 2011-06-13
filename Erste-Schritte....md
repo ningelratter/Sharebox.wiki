@@ -8,7 +8,7 @@ Rechts auf der Seite auf die der Link "SSH Public Key einrichten" verweist, find
 
       Need help with public keys?
 
-Dies ist die Anleitung für das Einrichten des [SSH Public Key einrichten](https://github.com/account/ssh).
+Dies ist die Anleitung für das Einrichten des [SSH Public Key](https://github.com/account/ssh).
 
 ***
 
