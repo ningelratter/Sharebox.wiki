@@ -5,7 +5,7 @@ Das klingt alles furchtbar penibel - erleichtert uns aber immens die Arbeit.
 
 1. _Kommentiert_ alles was ihr implementiert _SOFORT_. 
 
-2. _Sortiert den Quelltext inhaltlich sinnvoll_ (bspw. erst alle Buttons erzeugen, dann die Label, dann die  Textfields).
+2. _Sortiert den Quelltext inhaltlich sinnvoll_ (bspw. für die GUI erst alle Buttons erzeugen, dann die Label, dann die  Textfields oder bei views mit vielen Elementen - der Reihenfolge entsprechned der Aufteilung in der GUI). Bei Serviceklassen entsprechend der Logik. 
 
 3. Kommentierung der Klasse selbst mit Angabe des _Autors_ und der _Version(Datum)_!  
                     
