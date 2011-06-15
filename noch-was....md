@@ -8,3 +8,5 @@ Achtung bei Kommentaren - bitte nicht über zwei Zeilen kommentieren!!! Es sei d
 Falls Eclipse nach dem "runterladen" der Datei immer noch rummeckert - dann geht auf den Reiter Projekt/Clean und setzt das Häkchen bei clean (rechts). Dann sollte es klappen. 
 
 Denkt dran, in Eclipse das Regelset zu implementieren, dass wir vorgegeben bekommen haben!
+
+Bitte erstellt euch in Eclipse erst ein Projekt mit den entsprechenden Packages und ladet dann die Klassen via git rein.
